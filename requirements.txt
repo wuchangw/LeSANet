@@ -1,0 +1,5 @@
+# Dependencies for the LeSANet model and supporting modules.
+torch
+numpy
+scipy
+dynamic-network-architectures
